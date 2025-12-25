@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# WhatsApp session (sensitive - do not share!)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Logs
+logs/*.log
+
+# Runtime data (optional - remove if you want to track leads)
+# data/leads.json
+# data/sent.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,25 @@
+{
+  "name": "360ghar-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp automation bot for 360Ghar.com - Gurugram PG & Rental platform",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "outreach": "node src/index.js --outreach"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "real-estate",
+    "gurugram",
+    "pg",
+    "rental"
+  ],
+  "author": "360Ghar",
+  "license": "MIT",
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "csv-parser": "^3.0.0"
+  }
+}
